@@ -21,4 +21,4 @@ A web-based platform to buy, sell, and exchange old books.
 4. Open http://localhost/bookloop
 
 ## 👨‍💻 Author
-Your Name
+Tanmay P
